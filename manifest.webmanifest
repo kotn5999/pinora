@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "Pinora — Save it. Keep it. Find it.",
+  "short_name": "Pinora",
+  "description": "เก็บลิงก์ รูปภาพ วิดีโอ ไฟล์ โน้ต และงาน ไว้ในบอร์ดที่ค้นหาเจอง่าย",
+  "lang": "th",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8F7FD",
+  "theme_color": "#7C3AED",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "share_target": {
+    "action": "./",
+    "method": "GET",
+    "params": { "title": "title", "text": "text", "url": "url" }
+  },
+  "shortcuts": [
+    { "name": "บันทึกด่วน", "short_name": "Quick save", "url": "./?quick=1", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
