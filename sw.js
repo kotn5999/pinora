@@ -3,8 +3,8 @@
  * - ไอคอน / manifest / ฟอนต์ Google: cache-first (stale-while-revalidate)
  * เปลี่ยน VERSION ทุกครั้งที่อยากล้าง cache เก่า
  */
-const VERSION = 'pinora-v1'
-const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './favicon.png']
+const VERSION = 'pinora-v2'
+const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon.png']
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()))
